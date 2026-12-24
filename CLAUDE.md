@@ -16,6 +16,7 @@ Bütün ürün ve hizmet metinleri `apps/web/lib/offerings.ts` içinde (site ve 
 - Yazılımlar (`SOFTWARE`): Randevu, CRM, Emlak Sistemi, B2B.
 - Entegrasyonlar (`INTEGRATIONS`): E-Ticaret, Banka, Kasa; "Senin sistemin" merkezine bağlanır.
 - Logo hizmetleri: Logo ERP entegrasyonu; Logo Object Designer ile uyarlama (Tiger serisi, Bordro Plus); Logo Cloud Connect kuralları.
+- Docmoon (Android uygulaması): `/docmoon/`, ana sayfada Logo hizmetleri listesinden açılır; görseller `apps/web/public/docmoon/`. Google Play'de yayınlanınca "Yakında" yazısı mağaza düğmesiyle değişecek.
 - "Nasıl çalışır": ayın dört evresi = projenin dört adımı (keşif, plan ve teklif, kurulum, destek), `PROJECT_PHASES`.
 - Logo: "Hilal Vadi" (hilal, içindeki vadiyi kucaklar), `design/brand/logo.svg`.
 - Sonra: her ürün için görsel/video sayfası (`/urunler/<slug>`), ürünler bitince.
