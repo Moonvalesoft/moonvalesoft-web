@@ -15,6 +15,7 @@ export function Header() {
         <a href={`${BASE}/#urunler`} className="text-muted no-underline hover:text-fg">Yazılımlar</a>
         <a href={`${BASE}/#entegrasyonlar`} className="text-muted no-underline hover:text-fg">Entegrasyonlar</a>
         <a href={`${BASE}/#logo`} className="text-muted no-underline hover:text-fg">Logo</a>
+        <a href={`${BASE}/docmoon/`} className="text-muted no-underline hover:text-fg">Docmoon</a>
         <a href={`${BASE}/#nasil`} className="text-muted no-underline hover:text-fg">Nasıl çalışır</a>
         <a href={`${BASE}/#ben`} className="text-muted no-underline hover:text-fg">Hakkımda</a>
       </nav>
