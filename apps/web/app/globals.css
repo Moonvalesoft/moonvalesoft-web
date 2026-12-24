@@ -52,6 +52,10 @@
   .legal-prose th, .legal-prose td { @apply px-3 py-2 text-left align-top; border: 1px solid var(--mv-border); }
   .legal-prose blockquote { @apply border-l-2 pl-4; border-color: var(--mv-border-strong); }
   .legal-prose code { @apply rounded-sm px-1 text-sm; background: var(--mv-surface); }
+  /* Üst menü: Gündüz modunda mavi gökyüzü üstünde okunsun diye tam metin rengi. */
+  .nav-link { color: var(--mv-text-muted); text-decoration: none; }
+  .nav-link:hover { color: var(--mv-text); text-decoration: underline; text-underline-offset: 4px; }
+  [data-theme="gunduz"] .nav-link { color: var(--mv-text); }
   .container-mv { width: 100%; max-width: var(--mv-max-width); margin-inline: auto; padding-inline: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
