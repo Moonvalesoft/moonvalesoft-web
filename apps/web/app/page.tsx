@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react';
 import { Icon, TelegramIcon } from '@/components/icon';
 import { Portrait } from '@/components/portrait';
 import { HeroScene, RidgeStrip } from '@/components/scene';
@@ -38,7 +39,28 @@ function OfferingRow({ o }: { o: Offering }) {
   );
 }
 
-function OfferingGroup({ id, title, intro, items }: { id: string; title: string; intro: string; items: Offering[] }) {
+/** Hazır uygulama: teklif yerine kendi sayfasına gider. */
+function DocmoonRow() {
+  const base = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+  return (
+    <li className="grid grid-cols-[auto_1fr] items-start gap-x-5 gap-y-4 rounded-lg px-3 py-6 transition-colors hover:bg-surface sm:-mx-3 sm:grid-cols-[auto_1fr_auto] sm:items-center">
+      <img src={`${base}/docmoon/simge.webp`} alt="" width={56} height={56} className="rounded-md" />
+      <div>
+        <h3 className="text-2xl font-semibold">Docmoon</h3>
+        <p className="mt-1 max-w-[52ch] text-muted">e-Logo faturalarını telefonunda gör, imzanı ekle ve gönder. Android uygulaması.</p>
+      </div>
+      <a
+        href={`${base}/docmoon/`}
+        className={buttonClass('outline', 'col-start-2 justify-self-start sm:col-start-auto sm:justify-self-end')}
+        aria-label="Docmoon'u incele"
+      >
+        İncele
+      </a>
+    </li>
+  );
+}
+
+function OfferingGroup({ id, title, intro, items, children }: { id: string; title: string; intro: string; items: Offering[]; children?: ReactNode }) {
   return (
     <section id={id} aria-labelledby={`${id}-baslik`} className="container-mv grid scroll-mt-8 gap-8 py-20 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-16">
       <div className="md:sticky md:top-8 md:self-start">
@@ -51,6 +73,7 @@ function OfferingGroup({ id, title, intro, items }: { id: string; title: string;
         {items.map((o) => (
           <OfferingRow key={o.slug} o={o} />
         ))}
+        {children}
       </ul>
     </section>
   );
@@ -178,7 +201,9 @@ export default function Home() {
 
       <SoftwareSection />
       <IntegrationsSection />
-      <OfferingGroup id="logo" title="Logo hizmetleri" intro="Logo tarafında entegrasyon, uyarlama ve kural yazımı." items={LOGO_SERVICES} />
+      <OfferingGroup id="logo" title="Logo hizmetleri" intro="Logo tarafında entegrasyon, uyarlama ve kural yazımı." items={LOGO_SERVICES}>
+        <DocmoonRow />
+      </OfferingGroup>
 
       <section id="nasil" aria-labelledby="nasil-baslik" className="mt-8 scroll-mt-8 border-y border-line bg-section px-6 py-28">
         <div className="mx-auto max-w-[var(--mv-max-width)]">
