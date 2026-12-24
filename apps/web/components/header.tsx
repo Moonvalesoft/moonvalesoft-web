@@ -12,12 +12,12 @@ export function Header() {
     <header className="container-mv relative z-20 flex h-24 items-center justify-between gap-4">
       <Logo />
       <nav aria-label="Ana menü" className="hidden gap-x-6 text-[15px] lg:flex [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
-        <a href={`${BASE}/#urunler`} className="text-muted no-underline hover:text-fg">Yazılımlar</a>
-        <a href={`${BASE}/#entegrasyonlar`} className="text-muted no-underline hover:text-fg">Entegrasyonlar</a>
-        <a href={`${BASE}/#logo`} className="text-muted no-underline hover:text-fg">Logo</a>
-        <a href={`${BASE}/docmoon/`} className="text-muted no-underline hover:text-fg">Docmoon</a>
-        <a href={`${BASE}/#nasil`} className="text-muted no-underline hover:text-fg">Nasıl çalışır</a>
-        <a href={`${BASE}/#ben`} className="text-muted no-underline hover:text-fg">Hakkımda</a>
+        <a href={`${BASE}/#urunler`} className="nav-link">Yazılımlar</a>
+        <a href={`${BASE}/#entegrasyonlar`} className="nav-link">Entegrasyonlar</a>
+        <a href={`${BASE}/#logo`} className="nav-link">Logo</a>
+        <a href={`${BASE}/docmoon/`} className="nav-link">Docmoon</a>
+        <a href={`${BASE}/#nasil`} className="nav-link">Nasıl çalışır</a>
+        <a href={`${BASE}/#ben`} className="nav-link">Hakkımda</a>
       </nav>
       <div className="flex shrink-0 items-center gap-2 text-[15px] sm:gap-3">
         <ThemeToggle />
