@@ -63,7 +63,7 @@ function DocmoonRow() {
 function OfferingGroup({ id, title, intro, items, children }: { id: string; title: string; intro: string; items: Offering[]; children?: ReactNode }) {
   return (
     <section id={id} aria-labelledby={`${id}-baslik`} className="container-mv grid scroll-mt-8 gap-8 py-20 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] md:gap-16">
-      <div className="md:sticky md:top-8 md:self-start">
+      <div className="md:sticky md:top-28 md:self-start">
         <h2 id={`${id}-baslik`} className="text-[clamp(32px,4vw,52px)] font-semibold leading-[1.1]">
           {title}
         </h2>
